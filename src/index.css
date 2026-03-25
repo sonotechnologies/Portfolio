@@ -1,0 +1,28 @@
+/* ---------- THEME VARIABLES ---------- */
+:root {
+  --bg-main: #0b1b2b;
+  --bg-soft: #0a1624;
+
+  --text-main: #ffffff;
+  --text-soft: #ffffffd9;
+
+  --brand-main: #f25c4d;
+  --brand-hover: #ff745e;
+
+  --card-bg: #102030;
+  --card-border: rgba(255,255,255,0.1);
+}
+
+[data-theme='light'] {
+  --bg-main: #ffffff;
+  --bg-soft: #f4f7fa;
+
+  --text-main: #0b1b2b;
+  --text-soft: #1a2a3a;
+
+  --brand-main: #f25c4d;
+  --brand-hover: #ff745e;
+
+  --card-bg: #ffffff;
+  --card-border: rgba(0,0,0,0.1);
+}
